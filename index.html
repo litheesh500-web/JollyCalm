@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jolly Calm | Premium Chocolates</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================================
+         NAVBAR
+    ================================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            JOLLY <span>CALM</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#flavours">Flavours</a>
+            <a href="#offers">Offers</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+            <a href="#cart">Cart 🛒</a>
+        </nav>
+
+        <button class="shop-btn">
+            Shop Now
+        </button>
+
+    </header>
+
+
+    <!-- ================================
+         HERO
+    ================================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                PREMIUM CHOCOLATE EXPERIENCE
+            </p>
+
+            <h1>
+                Happiness<br>
+                Wrapped in <span>Chocolate.</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover beautifully crafted chocolates made with
+                rich cocoa, delicious fillings and unforgettable
+                flavours. Every bite is created to make your
+                moments a little sweeter.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#flavours" class="primary-btn">
+                    Shop Chocolates
+                </a>
+
+                <button class="secondary-btn">
+                    Explore Flavours
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/hero.png"
+                 alt="Jolly Calm Premium Chocolate">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         FLAVOURS
+    ================================= -->
+
+    <section class="flavours-section" id="flavours">
+
+        <div class="section-heading">
+
+            <p>OUR SIGNATURE COLLECTION</p>
+
+            <h2>
+                Discover Your <span>Flavour</span>
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="section-description">
+                Explore our delicious collection of handcrafted
+                chocolate flavours.
+            </p>
+
+        </div>
+
+
+        <div class="flavour-container">
+
+            <!-- 1 STRAWBERRY -->
+
+            <div class="flavour-card">
+
+                <div class="flavour-image strawberry"></div>
+
+                <div class="flavour-content">
+
+                    <h3>Strawberry</h3>
+
+                    <p>
+                        Smooth chocolate filled with
+                        delicious strawberry cream.
+                    </p>
+
+                    <div class="flavour-bottom">
+
+                        <span class="flavour-price">₹299</span>
+
+                        <button class="cart-btn"
+                            data-product="Strawberry"
+                            data-price="299"
+                            data-image="images/strawberry.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 2 VANILLA -->
+
+            <div class="flavour-card">
+
+                <div class="flavour-image vanilla"></div>
+
+                <div class="flavour-content">
+
+                    <h3>Vanilla</h3>
+
+                    <p>
+                        Creamy vanilla filling wrapped
+                        in rich premium chocolate.
+                    </p>
+
+                    <div class="flavour-bottom">
+
+                        <span class="flavour-price">₹299</span>
+
+                        <button class="cart-btn"
+                            data-product="Vanilla"
+                            data-price="299"
+                            data-image="images/vanilla.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3 CARAMEL -->
+
+            <div class="flavour-card">
+
+                <div class="flavour-image caramel"></div>
+
+                <div class="flavour-content">
+
+                    <h3>Caramel</h3>
+
+                    <p>
+                        Sweet golden caramel blended with
+                        smooth chocolate.
+                    </p>
+
+                    <div class="flavour-bottom">
+
+                        <span class="flavour-price">₹299</span>
+
+                        <button class="cart-btn"
+                            data-product="Caramel"
+                            data-price="299"
+                            data-image="images/caramel.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 4 MILKY -->
+
+            <div class="flavour-card">
+
+                <div class="flavour-image milky"></div>
+
+                <div class="flavour-content">
+
+                    <h3>Milky</h3>
+
+                    <p>
+                        Extra creamy milk chocolate with
+                        a soft and delicious finish.
+                    </p>
+
+                    <div class="flavour-bottom">
+
+                        <span class="flavour-price">₹299</span>
+
+                        <button class="cart-btn"
+                            data-product="Milky"
+                            data-price="299"
+                            data-image="images/milky.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HIDDEN FLAVOURS -->
+
+            <div class="hidden-flavours" id="hiddenFlavours">
+
+
+                <!-- 5 HAZELNUT -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image hazelnut"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Hazelnut</h3>
+
+                        <p>
+                            Roasted hazelnut cream combined
+                            with smooth premium chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Hazelnut"
+                                data-price="299"
+                                data-image="images/hazelnut.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 6 ORANGE -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image orange"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Orange</h3>
+
+                        <p>
+                            Refreshing orange flavour with
+                            rich dark chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Orange"
+                                data-price="299"
+                                data-image="images/orange.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 7 COOKIES -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image cookies"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Cookies & Cream</h3>
+
+                        <p>
+                            Crunchy cookie pieces mixed with
+                            smooth creamy chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Cookies & Cream"
+                                data-price="299"
+                                data-image="images/cookies.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 8 DARK -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image dark"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Dark Cocoa</h3>
+
+                        <p>
+                            Deep cocoa flavour for those who
+                            love rich dark chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Dark Cocoa"
+                                data-price="299"
+                                data-image="images/dark.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 9 MOCHA -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image mocha"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Mocha</h3>
+
+                        <p>
+                            A delicious combination of coffee,
+                            cocoa and creamy chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Mocha"
+                                data-price="299"
+                                data-image="images/mocha.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 10 MATCHA -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image matcha"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Matcha</h3>
+
+                        <p>
+                            Smooth green tea matcha flavour
+                            blended with creamy chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Matcha"
+                                data-price="299"
+                                data-image="images/matcha.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 11 BUTTERSCOTCH -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image butterscotch"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Butterscotch</h3>
+
+                        <p>
+                            Buttery caramelized sweetness with
+                            crunchy butterscotch pieces.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Butterscotch"
+                                data-price="299"
+                                data-image="images/butterscotch.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 12 BLUEBERRY -->
+
+                <div class="flavour-card">
+
+                    <div class="flavour-image blueberry"></div>
+
+                    <div class="flavour-content">
+
+                        <h3>Blueberry</h3>
+
+                        <p>
+                            Fruity blueberry cream surrounded
+                            by rich chocolate.
+                        </p>
+
+                        <div class="flavour-bottom">
+
+                            <span class="flavour-price">₹299</span>
+
+                            <button class="cart-btn"
+                                data-product="Blueberry"
+                                data-price="299"
+                                data-image="images/blueberry.png">
+
+                                Add to Cart
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="view-products">
+
+            <button
+                class="view-all-btn"
+                id="viewAllFlavours">
+
+                View All Flavours
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         MILKSHAKE COMBOS
+    ================================= -->
+
+    <section class="combo-section">
+
+        <div class="section-heading">
+
+            <p>CHOCOLATE + MILKSHAKE</p>
+
+            <h2>
+                Special <span>Combos</span>
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="section-description">
+                Enjoy your favourite chocolate with a delicious milkshake.
+            </p>
+
+        </div>
+
+
+        <div class="combo-container">
+
+
+            <!-- STRAWBERRY COMBO -->
+
+            <div class="combo-card">
+
+                <img
+                    src="images/strawberry-milkshake.png"
+                    alt="Strawberry Milkshake">
+
+                <div class="combo-info">
+
+                    <h3>
+                        Strawberry Dream + Strawberry Milkshake
+                    </h3>
+
+                    <p>
+                        Premium strawberry chocolate with
+                        a refreshing strawberry milkshake.
+                    </p>
+
+                    <div class="combo-bottom">
+
+                        <span>₹344</span>
+
+                        <button class="cart-btn"
+                            data-product="Strawberry Dream + Strawberry Milkshake"
+                            data-price="344"
+                            data-image="images/strawberry-milkshake.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PISTACHIO COMBO -->
+
+            <div class="combo-card">
+
+                <img
+                    src="images/pistachio-milkshake.png"
+                    alt="Pistachio Milkshake">
+
+                <div class="combo-info">
+
+                    <h3>
+                        Pistachio + Pista Milkshake
+                    </h3>
+
+                    <p>
+                        Rich pistachio chocolate paired with
+                        creamy pista milkshake.
+                    </p>
+
+                    <div class="combo-bottom">
+
+                        <span>₹369</span>
+
+                        <button class="cart-btn"
+                            data-product="Pistachio + Pista Milkshake"
+                            data-price="369"
+                            data-image="images/pistachio-milkshake.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RED VELVET COMBO -->
+
+            <div class="combo-card">
+
+                <img
+                    src="images/redvelvet-milkshake.png"
+                    alt="Red Velvet Milkshake">
+
+                <div class="combo-info">
+
+                    <h3>
+                        Red Velvet Cream + Chocolate Milkshake
+                    </h3>
+
+                    <p>
+                        Soft red velvet cream chocolate with
+                        rich chocolate milkshake.
+                    </p>
+
+                    <div class="combo-bottom">
+
+                        <span>₹379</span>
+
+                        <button class="cart-btn"
+                            data-product="Red Velvet Cream + Chocolate Milkshake"
+                            data-price="379"
+                            data-image="images/redvelvet-milkshake.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BLACKCURRENT COMBO -->
+
+            <div class="combo-card">
+
+                <img
+                    src="images/blackcurrent-milkshake.png"
+                    alt="Blackcurrent Milkshake">
+
+                <div class="combo-info">
+
+                    <h3>
+                        Blackcurrent + Vanilla Milkshake
+                    </h3>
+
+                    <p>
+                        Delicious blackcurrent chocolate with
+                        smooth vanilla milkshake.
+                    </p>
+
+                    <div class="combo-bottom">
+
+                        <span>₹359</span>
+
+                        <button class="cart-btn"
+                            data-product="Blackcurrent + Vanilla Milkshake"
+                            data-price="359"
+                            data-image="images/blackcurrent-milkshake.png">
+
+                            Add to Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         CART / YOUR ORDER
+    ================================= -->
+
+    <section class="cart-section" id="cart">
+
+        <div class="section-heading">
+
+            <p>YOUR ORDER</p>
+
+            <h2>
+                Your <span>Cart</span>
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="section-description">
+                Review your selected chocolates and place your order.
+            </p>
+
+        </div>
+
+
+        <div class="cart-layout">
+
+            <div class="cart-image">
+
+                <img
+                    src="images/your-order.png"
+                    alt="Your Jolly Calm Order">
+
+            </div>
+
+
+            <div class="cart-box">
+
+                <div id="cartItems">
+
+                    <p class="empty-cart">
+                        Your cart is empty 🍫
+                    </p>
+
+                </div>
+
+
+                <div class="cart-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="cartTotal">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+                <button
+                    class="buy-now-btn"
+                    id="buyNowBtn">
+
+                    Buy Now
+
+                </button>
+
+                <button
+                    class="clear-cart-btn"
+                    id="clearCartBtn">
+
+                    Clear Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         SWEET OFFERS
+    ================================= -->
+
+    <section class="offers-section" id="offers">
+
+        <div class="section-heading">
+
+            <p>SWEET OFFERS</p>
+
+            <h2>
+                Share the <span>Happiness</span>
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="section-description">
+                Special chocolate offers made for special moments.
+            </p>
+
+        </div>
+
+
+        <!-- 4 OFFER IMAGES -->
+
+        <div class="offer-image-container">
+
+            <div class="offer-image-card">
+
+                <img
+                    src="images/offer-1.png"
+                    alt="Jolly Calm Gift Collection">
+
+                <h3>
+                    Gift Collection
+                </h3>
+
+            </div>
+
+
+            <div class="offer-image-card">
+
+                <img
+                    src="images/offer-2.png"
+                    alt="Jolly Calm Love Box">
+
+                <h3>
+                    Love Box
+                </h3>
+
+            </div>
+
+
+            <div class="offer-image-card">
+
+                <img
+                    src="images/offer-3.png"
+                    alt="Jolly Calm Premium Box">
+
+                <h3>
+                    Premium Box
+                </h3>
+
+            </div>
+
+
+            <div class="offer-image-card">
+
+                <img
+                    src="images/offer-4.png"
+                    alt="Jolly Calm Chocolate Gift">
+
+                <h3>
+                    Celebration Box
+                </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         ABOUT
+    ================================= -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img
+                    src="images/crafted-with-love.png"
+                    alt="Crafted with Love">
+
+            </div>
+
+
+            <div class="about-content">
+
+                <p class="about-small-title">
+                    OUR STORY
+                </p>
+
+                <h2>
+                    Crafted with
+                    <span>Love.</span>
+                </h2>
+
+                <div class="about-line"></div>
+
+                <p class="about-text">
+                    Jolly Calm was created with one simple idea:
+                    chocolate should make people happy.
+                </p>
+
+                <p class="about-text">
+                    We combine premium cocoa, delicious fillings
+                    and beautiful presentation to create chocolates
+                    that turn ordinary moments into memorable ones.
+                </p>
+
+
+                <div class="about-features">
+
+                    <div class="about-feature">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h4>
+                                Premium Ingredients
+                            </h4>
+
+                            <p>
+                                Carefully selected quality ingredients.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="about-feature">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h4>
+                                Handcrafted
+                            </h4>
+
+                            <p>
+                                Made with care and attention to detail.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="about-feature">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h4>
+                                Made for Happiness
+                            </h4>
+
+                            <p>
+                                Every chocolate is made to create joy.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button class="story-btn">
+                    Discover Our Story
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         REVIEWS
+    ================================= -->
+
+    <section class="reviews-section" id="reviews">
+
+        <div class="section-heading">
+
+            <p>HAPPY CHOCOLATE LOVERS</p>
+
+            <h2>
+                What They <span>Say</span>
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="section-description">
+                Real love from people who enjoy Jolly Calm.
+            </p>
+
+        </div>
+
+
+        <div class="review-container">
+
+
+            <div class="review-card">
+
+                <div class="customer-avatar">
+                    A
+                </div>
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
+                <p class="review-text">
+                    "The strawberry chocolate was absolutely
+                    delicious. The filling was creamy and fresh."
+                </p>
+
+                <h3>
+                    Ananya
+                </h3>
+
+                <span>
+                    Happy Customer
+                </span>
+
+            </div>
+
+
+            <div class="review-card featured-review">
+
+                <div class="customer-avatar">
+                    R
+                </div>
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
+                <p class="review-text">
+                    "Jolly Calm chocolates are amazing!
+                    The packaging looks premium and the taste
+                    is even better."
+                </p>
+
+                <h3>
+                    Rahul
+                </h3>
+
+                <span>
+                    Chocolate Lover
+                </span>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="customer-avatar">
+                    S
+                </div>
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
+                <p class="review-text">
+                    "I ordered the premium gift box for my
+                    friend's birthday. Everyone loved it!"
+                </p>
+
+                <h3>
+                    Sneha
+                </h3>
+
+                <span>
+                    Happy Customer
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         CONTACT
+    ================================= -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="section-heading">
+
+            <p>GET IN TOUCH</p>
+
+            <h2>
+                Let's Talk <span>Chocolate</span>
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="section-description">
+                Have a question? We'd love to hear from you.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <div class="contact-info">
+
+                <h3>
+                    Contact Us
+                </h3>
+
+                <p>
+                    Whether you have a question about our chocolates,
+                    an order or a special gift request, feel free
+                    to contact us.
+                </p>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📧
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Email
+                        </h4>
+
+                        <p>
+                            hello@jollycalm.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📞
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Phone
+                        </h4>
+
+                        <p>
+                            +91 98765 43210
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Location
+                        </h4>
+
+                        <p>
+                            Chennai, Tamil Nadu, India
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <form
+                class="contact-form"
+                id="contactForm">
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter 10 digit phone number"
+                        maxlength="10"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="6"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="send-btn">
+
+                    Send Message 🍫
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    JOLLY <span>CALM</span>
+                </div>
+
+                <p>
+                    Happiness in Every Bite.
+                </p>
+
+                <p class="footer-description">
+                    Premium chocolates created with love,
+                    quality ingredients and delicious flavours
+                    to make every moment sweeter.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#flavours">
+                    Flavours
+                </a>
+
+                <a href="#offers">
+                    Offers
+                </a>
+
+                <a href="#about">
+                    About Us
+                </a>
+
+                <a href="#cart">
+                    Your Cart
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Customer Care
+                </h3>
+
+                <a href="#contact">
+                    Contact Us
+                </a>
+
+                <a href="#contact">
+                    Help Center
+                </a>
+
+                <a href="#contact">
+                    Shipping
+                </a>
+
+                <a href="#contact">
+                    Returns
+                </a>
+
+                <a href="#contact">
+                    FAQ
+                </a>
+
+            </div>
+
+
+            <div class="footer-newsletter">
+
+                <h3>
+                    Stay Sweet
+                </h3>
+
+                <p>
+                    Subscribe to our newsletter for new flavours,
+                    special offers and chocolate updates.
+                </p>
+
+
+                <form id="newsletterForm">
+
+                    <div class="newsletter-input">
+
+                        <input
+                            type="email"
+                            id="newsletterEmail"
+                            placeholder="Your email address"
+                            required>
+
+                        <button type="submit">
+                            Join
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <div class="social-links">
+
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Pinterest</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Jolly Calm. All Rights Reserved.
+            </p>
+
+            <p>
+                Crafted with ❤️ & 🍫
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
